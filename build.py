@@ -553,11 +553,11 @@ def render_index(data, syl, done, lessons):
     p.append('<section class="hero"><div class="hero-inner">')
     p.append('<p class="hero-badge">以中觀為主軸，按歷史順序讀</p>')
     p.append(f"<h1>{esc(SITE_TITLE)}</h1>")
-    p.append('<p class="hero-lead">每天一課、約 15 分鐘。先讀中觀要回應的阿含與部派，再讀般若經、龍樹與《大智度論》，'
+    p.append('<p class="hero-lead">每天一課、約 15 分鐘。先讀中觀要回應的阿含與部派，再讀般若經、龍樹與<a href="https://cbetaonline.dila.edu.tw/zh/T25n1509_p0057a03" target="_blank" rel="noopener">《大智度論》</a>，'
              '然後順著歷史，看中觀如何被漢傳三論、唯識、如來藏、密教、天台、華嚴、禪與藏傳各宗接續或回應。</p>')
     stats = [(len(data["units"]), "個單元"), (total, "堂課"), (n_done, "堂已上線"), (15, "分鐘一堂")]
     p.append('<div class="stats">' + "".join(f'<div class="stat"><strong>{n}</strong><span>{esc(lbl)}</span></div>' for n, lbl in stats) + "</div>")
-    p.append('<p class="hero-hint">建議讀法：一天讀一課；讀的時候有問題就提出來，答案會展開在那一課的課文裡。</p>')
+    p.append('<p class="hero-hint">建議讀法：一天讀一課；讀的時候有問題就提出來，解答會加進那一課，點課文中的連結就能打開。</p>')
     p.append("</div></section>")
 
     p.append('<div class="layout">')
